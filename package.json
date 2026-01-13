@@ -1,0 +1,28 @@
+{
+  "name": "interview-question-generator",
+  "version": "1.0.0",
+  "description": "Generate thoughtful interview questions using Claude AI",
+  "main": "interview_questions.ts",
+  "scripts": {
+    "start": "ts-node interview_questions.ts",
+    "build": "tsc",
+    "example": "ts-node examples/marketing_manager.ts"
+  },
+  "keywords": [
+    "interview",
+    "questions",
+    "ai",
+    "claude",
+    "anthropic"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
